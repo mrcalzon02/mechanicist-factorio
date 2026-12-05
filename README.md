@@ -1,12 +1,12 @@
 # Mechanicist Factorio
 
-**Latest development release:** **v0.1.3 — Factorio 2.1 localization repairs**  
-**Last verified official engine before this patch:** Factorio **2.1.24** (build 87808) on v0.1.2. New v0.1.3 runtime validation and release publication are gated on CI.
+**Latest GitHub release:** **v0.1.3 — Factorio 2.1 localization repairs**  
+**Verified runtime:** The v0.1.3 package passed all eight headless configurations on official Factorio **2.1.25** (build 88022). [Validation run](https://github.com/mrcalzon02/mechanicist-factorio/actions/runs/45270507899).
 
 Mechanicus-inspired **English localization and lore retheme** for Factorio, using existing internal prototype IDs. No tanks or vehicles are added by this mod.
 
 ## Install
-1. Download the latest **mechanicist-factorio_0.1.3.zip** directly from [GitHub Releases](https://github.com/mrcalzon02/mechanicist-factorio/releases/tag/v0.1.3) when the new release is published, or from the [Factorio Mod Portal](https://mods.factorio.com/mod/mechanicist-factorio) once it lists 0.1.3.
+1. Download the latest **mechanicist-factorio_0.1.3.zip** from [GitHub Releases](https://github.com/mrcalzon02/mechanicist-factorio/releases/tag/v0.1.3), which also provides its SHA-256 checksum. Use the [Factorio Mod Portal](https://mods.factorio.com/mod/mechanicist-factorio) only if it lists the same version.
 2. Keep the ZIP intact, and copy it into Factorio's **mods** folder: Windows %APPDATA%\Factorio\mods\ ; Linux ~/.factorio/mods/ ; macOS ~/Library/Application Support/factorio/mods/ .
 3. Disable/remove old Mechanicist versions. In Factorio 2.1's Mods menu, enable the new version and restart if prompted. Base, Elevated Rails, Recycler, Quality and Space Age are supported individually where applicable and in the complete expansion combination.
 
