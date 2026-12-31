@@ -11,12 +11,9 @@ local MOD_VERSION = "0.1.3"
 local XENOS_WARNING_ELEMENT = "mechanicist_orky_business_xenos_warning"
 local XENOS_WARNING_TICK_RATE = 30
 
-local XENOS_WARNING_TEXT_A = "[img=utility/warning_icon] XENOS USER DETECTED"
-local XENOS_WARNING_TEXT_B = "[img=utility/warning_icon] CRANIAL IMPLANT FAILURE"
-local XENOS_WARNING_TOOLTIP =
-  "Warning: Mechanicus-approved sanctified info implant has detected a xenos user!\n" ..
-  "Attempting to self-detonate cranial implant...\n" ..
-  "Detonation failed. Rebooting."
+local XENOS_WARNING_TEXT_A = {"mechanicist-core.xenos-user"}
+local XENOS_WARNING_TEXT_B = {"mechanicist-core.implant-failure"}
+local XENOS_WARNING_TOOLTIP = {"mechanicist-core.implant-warning"}
 
 local function runtime_store()
   if storage ~= nil then

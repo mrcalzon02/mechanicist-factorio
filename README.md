@@ -3,7 +3,7 @@
 **Latest GitHub release:** **v0.1.3 — Factorio 2.1 localization repairs**  
 **Verified runtime:** The v0.1.3 package passed all eight headless configurations on official Factorio **2.1.25** (build 88022). [Validation run](https://github.com/mrcalzon02/mechanicist-factorio/actions/runs/45270507899).
 
-Mechanicus-inspired **English localization and lore retheme** for Factorio, using existing internal prototype IDs. No tanks or vehicles are added by this mod.
+Mechanicus-inspired **English and Russian localization and lore retheme** for Factorio, using existing internal prototype IDs. No tanks or vehicles are added by this mod.
 
 ## Install
 1. Download the latest **mechanicist-factorio_0.1.3.zip** from [GitHub Releases](https://github.com/mrcalzon02/mechanicist-factorio/releases/tag/v0.1.3), which also provides its SHA-256 checksum. Use the [Factorio Mod Portal](https://mods.factorio.com/mod/mechanicist-factorio) only if it lists the same version.
@@ -26,7 +26,7 @@ Each scenario must create a map, pass in-engine localization assertions, simulat
 [Headless validation workflow](https://github.com/mrcalzon02/mechanicist-factorio/actions/workflows/mechanicist-headless.yml) · [v0.1.3 release notes](RELEASE_NOTES.md) · [Mod-specific README](mechanicist-factorio_0.1.3/README.md).
 
 ## Scope and limitations
-- English-only translation files: base, Quality and Space Age. They are not foreign-language packs.
+- This source tree includes English and Russian for the base game, Quality and Space Age. Select Russian in Factorio’s language settings. The original v0.1.3 release archive only includes English.
 - Optional Informatron and Rampant Fixed pages are locale documentation hooks; **external third-party mods are not part of this isolated test environment**.
 - Headless test validation is not a visual screenshot check of every translated tooltip.
 - The optional Quality setting controls **prototype labels**, not global GUI/tip strings.
